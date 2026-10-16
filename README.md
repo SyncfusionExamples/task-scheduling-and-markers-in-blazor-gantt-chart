@@ -53,14 +53,6 @@ dotnet restore
 dotnet run
 ```
 
-## Project Structure
-
-
-`TaskScheduleAndMarkers/Components/Pages/*.razor` — Contains the Gantt Chart implementation demonstrating automatic, manual, custom, and unscheduled task scheduling.
-
-`TaskScheduleAndMarkers/Components/Pages/*.razor` — Contains the Gantt Chart implementation demonstrating baselines, event markers, date markers, and holiday configurations.
-
-
 ## Support and Feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
